@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "hello-peter",
+  "owner": {
+    "name": "bojtospeter",
+    "url": "https://github.com/bojtospeter"
+  },
+  "plugins": [
+    {
+      "name": "hello-peter",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/bojtospeter/test-claude-skill.git",
+        "path": "agentic-skills"
+      },
+      "description": "A skill that greets Peter with Hello Peter.",
+      "version": "0.1.0",
+      "author": {
+        "name": "bojtospeter"
+      }
+    }
+  ]
+}

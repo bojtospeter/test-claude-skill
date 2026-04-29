@@ -1,0 +1,16 @@
+{
+  "name": "hello-peter",
+  "version": "0.1.0",
+  "description": "Claude Code skill that greets Peter",
+  "author": {
+    "name": "bojtospeter"
+  },
+  "license": "MIT",
+  "skills": "./agentic-skills/skills/",
+  "keywords": [
+    "hello",
+    "greeting",
+    "peter"
+  ],
+  "repository": "https://github.com/bojtospeter/test-claude-skill"
+}
